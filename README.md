@@ -32,9 +32,9 @@ To see it on your computer, open `index.html` in a browser.
 - **GIF:** save it as `assets/grocery-rush.gif`. In the Grocery Rush tile, change the image's `src` to that file and delete its `srcset` and `sizes` lines. Update the `alt` text too.
 - **Play button:** find the "Play in browser" comment in the same tile, add the real link, and remove the comment marks.
 
-## Add the resume
+## Update the resume
 
-Save a copy **without a phone number** as `assets/resume.pdf`. Then remove the comment marks around the Resume button near the top of `index.html`.
+Replace `assets/resume.pdf` with the new version. Anyone can download it, so use a copy **without a phone number**.
 
 ## Use a custom domain later
 
